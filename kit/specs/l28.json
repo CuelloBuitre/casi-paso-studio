@@ -1,0 +1,501 @@
+[
+{
+"img": "X002",
+"type": "golpe",
+"p": {
+"n": "234 AÑOS",
+"sub": "LO VIO… Y NO LO SUPO"
+}
+},
+{
+"img": "X010",
+"type": "lupa",
+"p": {
+"x": 1200,
+"y": 430,
+"r": 170,
+"labels": [
+{
+"t": "JÚPITER",
+"x": 700,
+"y": 300
+},
+{
+"t": "4 LUNAS",
+"x": 700,
+"y": 420
+},
+{
+"t": "¿ESTRELLA?",
+"x": 1200,
+"y": 680
+}
+],
+"final": "NEPTUNO"
+}
+},
+{
+"img": "X019",
+"type": "orbitas",
+"p": {
+"title": "1781: EL SISTEMA SOLAR SE DUPLICA",
+"zoom": [
+[
+0,
+11
+],
+[
+2.4,
+11
+],
+[
+3.6,
+21
+]
+],
+"ruler": 5,
+"d": 6,
+"bodies": [
+{
+"a": 1,
+"at": 0.2,
+"dur": 0.6,
+"r": 5,
+"lab": "Tierra"
+},
+{
+"a": 5.2,
+"at": 0.5,
+"lab": "Júpiter"
+},
+{
+"a": 9.5,
+"at": 0.9,
+"lab": "Saturno 9,5 UA"
+},
+{
+"a": 19.2,
+"at": 3.0,
+"c": "#FFD400",
+"hl": 1,
+"lab": "URANO 19 UA"
+}
+],
+"end": "EL DOBLE",
+"endAt": 4.6
+}
+},
+{
+"img": "X024",
+"type": "linea",
+"p": {
+"title": "LO TUVIMOS DELANTE",
+"d": 7,
+"ev": [
+{
+"y": "1612",
+"t": "Galileo: «una estrella»"
+},
+{
+"y": "1690",
+"t": "Flamsteed: «34 Tauri»"
+},
+{
+"y": "1781",
+"t": "Herschel: «un cometa»"
+},
+{
+"y": "AGO 1846",
+"t": "Cambridge lo anota 2 veces"
+},
+{
+"y": "23-9-1846",
+"t": "Berlín: ¡ahí está!",
+"hl": 1
+}
+]
+}
+},
+{
+"img": "X038",
+"type": "lupa",
+"p": {
+"x": 960,
+"y": 440,
+"r": 200,
+"labels": [
+{
+"t": "23 ENE",
+"x": 560,
+"y": 440
+},
+{
+"t": "29 ENE",
+"x": 1360,
+"y": 440
+}
+],
+"final": "¡SE MUEVE!"
+}
+},
+{
+"img": "X043",
+"type": "grafica",
+"p": {
+"title": "PLUTÓN ENCOGE",
+"cap": "masa estimada, en Tierras (escala logarítmica)",
+"log": true,
+"d": 6.5,
+"pts": [
+[
+1915,
+7,
+"≈ 7"
+],
+[
+1931,
+1,
+"≈ 1"
+],
+[
+1948,
+0.1,
+"≈ 0,1"
+],
+[
+1976,
+0.01,
+"≈ 0,01"
+],
+[
+1978,
+0.002,
+"0,002"
+]
+],
+"end": "CADA VEZ MÁS PEQUEÑO",
+"cat": true
+}
+},
+{
+"img": "X045",
+"type": "tamano",
+"p": {
+"title": "MÁS PEQUEÑO QUE LA LUNA",
+"items": [
+{
+"n": "TIERRA",
+"v": 12742,
+"lab": "12.742 km",
+"c1": "#9fc4ff",
+"c2": "#1c3a6e"
+},
+{
+"n": "LUNA",
+"v": 3474,
+"lab": "3.474 km"
+},
+{
+"n": "PLUTÓN",
+"v": 2377,
+"lab": "2.377 km",
+"hl": 1,
+"c1": "#f0dcc0",
+"c2": "#6b4a32"
+}
+],
+"ruler": {
+"n": "ESPAÑA ≈ 1.000 km",
+"v": 1000
+}
+}
+},
+{
+"img": "X047",
+"type": "golpe",
+"p": {
+"n": "0,5 %",
+"sub": "EL ERROR QUE INVENTÓ EL PLANETA X"
+}
+},
+{
+"img": "X052",
+"type": "bifurcacion",
+"p": {
+"title": "PRAGA, 2006",
+"from": "PROPUESTA",
+"a": {
+"t": "12 PLANETAS",
+"sub": "con Ceres, Eris y Caronte"
+},
+"b": {
+"t": "8 PLANETAS + ENANOS",
+"sub": "lo que se votó el 24-8-2006"
+},
+"win": "b"
+}
+},
+{
+"img": "X053",
+"type": "proporcion",
+"p": {
+"title": "¿QUIÉN ECHÓ A PLUTÓN?",
+"n": 100,
+"k": 4,
+"hc": "#ff2a2a",
+"big": "4 %",
+"sub": "votaron 424 de unos 10.000 astrónomos"
+}
+},
+{
+"img": "X056",
+"type": "mapa",
+"p": {
+"title": "¿QUIÉN LO VIO PRIMERO?",
+"view": [
+-125,
+-36,
+5,
+48
+],
+"hl": [
+"Spain"
+],
+"pins": [
+{
+"n": "SIERRA NEVADA",
+"lon": -3.38,
+"lat": 37.06,
+"lab": "7-3-2003",
+"dx": -30,
+"al": "right"
+},
+{
+"n": "CERRO TOLOLO",
+"lon": -70.81,
+"lat": -30.17,
+"lab": "fotos de Brown"
+},
+{
+"n": "PASADENA",
+"lon": -118.13,
+"lat": 34.14,
+"lab": "28-12-2004"
+}
+],
+"end": "ANUNCIO: 29-7-2005",
+"d": 6,
+"endY": 940,
+"endX": 1300
+}
+},
+{
+"img": "X065",
+"type": "orbitas",
+"p": {
+"title": "¿QUIÉN LAS ORDENA?",
+"zoom": [
+[
+0,
+45
+],
+[
+1.2,
+45
+],
+[
+3.2,
+1100
+]
+],
+"d": 7,
+"bodies": [
+{
+"a": 30,
+"at": 0.2,
+"dur": 0.8,
+"lab": "Neptuno",
+"r": 6
+},
+{
+"a": 506,
+"e": 0.85,
+"w": 10,
+"at": 2.2,
+"dot": false,
+"c": "rgba(244,238,226,.7)",
+"lab": "Sedna"
+},
+{
+"a": 265,
+"e": 0.69,
+"w": -15,
+"at": 2.4,
+"dot": false,
+"c": "rgba(244,238,226,.55)"
+},
+{
+"a": 330,
+"e": 0.75,
+"w": 25,
+"at": 2.6,
+"dot": false,
+"c": "rgba(244,238,226,.55)"
+},
+{
+"a": 420,
+"e": 0.8,
+"w": -5,
+"at": 2.8,
+"dot": false,
+"c": "rgba(244,238,226,.55)"
+},
+{
+"a": 280,
+"e": 0.72,
+"w": 18,
+"at": 3.0,
+"dot": false,
+"c": "rgba(244,238,226,.55)"
+},
+{
+"a": 500,
+"e": 0.25,
+"w": 195,
+"at": 4.0,
+"dash": 1,
+"c": "#ff2a2a",
+"hl": 1,
+"lab": "PLANETA NUEVE ?"
+}
+],
+"sun": [
+1150,
+560
+]
+}
+},
+{
+"img": "X070",
+"type": "golpe",
+"p": {
+"n": "250.000",
+"sub": "VECES MENOS LUZ QUE AQUÍ: SU MEDIODÍA ES NUESTRA LUNA LLENA"
+}
+},
+{
+"img": "X073",
+"type": "barras",
+"p": {
+"title": "¿HASTA DÓNDE HEMOS LLEGADO?",
+"cap": "distancia al Sol, en UA (Tierra = 1)",
+"max": 800,
+"items": [
+{
+"n": "Neptuno",
+"v": 30,
+"lab": "30"
+},
+{
+"n": "Plutón",
+"v": 40,
+"lab": "40"
+},
+{
+"n": "Voyager 1 (49 años)",
+"v": 170,
+"lab": "≈ 170"
+},
+{
+"n": "Planeta Nueve",
+"v": 400,
+"v2": 800,
+"lab": "400-800 ?",
+"hl": 1
+}
+]
+}
+},
+{
+"img": "X077",
+"type": "barras",
+"p": {
+"title": "LOS PRIMOS DE PLUTÓN",
+"cap": "diámetro en km",
+"items": [
+{
+"n": "Plutón",
+"v": 2377
+},
+{
+"n": "Eris",
+"v": 2326
+},
+{
+"n": "Haumea",
+"v": 1600,
+"lab": "≈ 1.600"
+},
+{
+"n": "Makemake",
+"v": 1430,
+"lab": "≈ 1.430"
+},
+{
+"n": "Ceres",
+"v": 940
+},
+{
+"n": "2026 ED138",
+"v": 600,
+"v2": 1500,
+"lab": "600-1.500 ?",
+"cand": 1,
+"c": "#ff2a2a"
+},
+{
+"n": "TESS TNO-2",
+"v": 700,
+"v2": 900,
+"lab": "700-900 ?",
+"cand": 1,
+"c": "#ff2a2a"
+}
+],
+"note": "en rojo: candidatos de 2026, sin confirmar"
+}
+},
+{
+"img": "X084",
+"type": "partida",
+"p": {
+"a": {
+"h": "1612",
+"t": "LO VIO… Y LO LLAMÓ ESTRELLA"
+},
+"b": {
+"h": "2026",
+"t": "ESTABA EN LAS FOTOS… Y NADIE LO MIRÓ"
+}
+}
+},
+{
+"img": "X087",
+"type": "lista",
+"p": {
+"title": "7 CASIS",
+"upto": 7,
+"items": [
+"1612: Galileo, «una estrella»",
+"1690: Flamsteed, «34 Tauri»",
+"1781: Herschel, «un cometa»",
+"1846: Cambridge lo anota 2 veces",
+"1915: las placas de Lowell",
+"2003: Granada, Haumea en sus fotos",
+"2019: el candidato que vio una IA en 2026"
+],
+"seq": true,
+"d": 5
+}
+}
+]
